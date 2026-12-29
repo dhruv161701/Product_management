@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">product_management</string>
+
+    <string-array name="categories">
+        <item>home</item>
+        <item>vehical</item>
+        <item>medical</item>
+        <item>food</item>
+        <item>metal</item>
+    </string-array>
+</resources>
+

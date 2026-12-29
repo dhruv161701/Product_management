@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Product Management System"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Enter Product Name"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/product_name"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Product name"
+            android:inputType="textCapWords"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Select Category"
+            tools:ignore="HardcodedText" />
+
+        <Spinner
+            android:id="@+id/category"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Enter Price Here"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/price"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Price here"
+            android:inputType="numberDecimal"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Enter Stock Quantity"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/stock_quantity"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Stock Quantity"
+            android:inputType="number"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Enter Description"
+            tools:ignore="HardcodedText" />
+
+        <EditText
+            android:id="@+id/discription"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Product name"
+            android:inputType="textCapWords"
+            tools:ignore="Autofill,HardcodedText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Select Status"
+            tools:ignore="HardcodedText" />
+
+        <RadioGroup
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/active"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Active"
+                tools:ignore="HardcodedText" />
+
+            <RadioButton
+                android:id="@+id/inactive"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:text="Inactive"
+                tools:ignore="HardcodedText" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Select Product Image"
+            tools:ignore="HardcodedText" />
+
+        <ImageView
+            android:id="@+id/upload_img"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="8dp"
+            android:background="#EFEFEF"
+            android:scaleType="centerInside"
+            android:src="@android:drawable/ic_menu_gallery"
+            tools:ignore="ContentDescription" />
+
+        <Button
+            android:id="@+id/submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Submit"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/see_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Show data"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/update_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Data"
+            tools:ignore="HardcodedText" />
+
+        <Button
+            android:id="@+id/delete_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Data"
+            tools:ignore="HardcodedText" />
+    </LinearLayout>
+</ScrollView>
